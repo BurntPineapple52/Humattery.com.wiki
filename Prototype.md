@@ -1,7 +1,7 @@
-###Overall Idea - [Google Slides](https://docs.google.com/presentation/d/1-AEYi_Ox8rnmY76SDw9PLgWIrbCSESmIgeGdwIGj8r4/edit?usp=sharing)
+### Overall Idea - [Google Slides](https://docs.google.com/presentation/d/1-AEYi_Ox8rnmY76SDw9PLgWIrbCSESmIgeGdwIGj8r4/edit?usp=sharing)
 
 
-##Onboarding Flow:
+## Onboarding Flow:
 
 The onboarding flow is crucial as it sets the tone for the user's experience and helps them understand the app's purpose and functionality. Let's design a comprehensive onboarding flow using our prototype tools:
 
